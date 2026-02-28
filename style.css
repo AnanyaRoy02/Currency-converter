@@ -1,0 +1,75 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(222, 190, 150);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-top: 10rem; */
+    gap: 1rem;
+
+}
+form{
+    height: 25rem;
+    width: 25rem;
+    background-color: aliceblue;
+    padding: 1rem;
+    gap: 2rem;
+    border-radius: 0.5rem;
+    border: solid 1px rgb(46, 45, 45);
+
+}
+form input,select,button{
+    width: 100%;  /* 100% width of form */
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+form input{
+    height: 3rem;
+    font-size: 1rem;
+    border: 1px solid gainsboro;
+    padding-left: 0.5rem;
+    
+}
+.amount{
+    margin-top: 2rem;
+    gap: 2rem;
+}
+.amount p{
+    font-size: 1.22rem;
+}
+.select-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid gainsboro;
+}
+.dropdown{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.select-container img{
+    width: 2rem;
+}
+.select-container select{
+    font-size: 1rem;
+}
+.msg{
+    margin: 2rem 0 2rem 0;
+    font-size: larger;
+    
+}
+form button{
+    background-color: rgb(97, 4, 134);
+    color: white;
+    height: 3rem;
+    font-size: 1rem;
+}
